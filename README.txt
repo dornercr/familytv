@@ -1,0 +1,1 @@
+Upload index.html to GitHub Pages. Shared password: provided separately. HTTPS required. Public client-side encryption with a weak password is not strong access control. Only publish authorized streams.
